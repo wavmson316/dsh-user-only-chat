@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Only mine",
+    "description": "Adds one icon to the conversation title row that folds the chat down to the messages you wrote. Assistant replies, tool calls and process groups are hidden; hover a folded prompt to see the double-click hint, then double-click it to restore the full conversation and land on that turn. The fold is presentation only — the session log, trajectory and context views keep everything, and the preference is stored in this browser.",
+    "detail": "docs/DETAIL.md"
+  }
+}

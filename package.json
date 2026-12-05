@@ -1,0 +1,55 @@
+{
+  "name": "dsh-user-only-chat",
+  "version": "1.0.0",
+  "description": "Folds the conversation down to the messages you wrote, with double-click to land back on any turn.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "lib",
+    "locale",
+    "docs",
+    "assets",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "conversation",
+    "fold",
+    "user-messages",
+    "ui"
+  ],
+  "engines": {
+    "dsh": ">=0.2.0-rc.1 <1.0.0-0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wavmson316/dsh-user-only-chat.git"
+  },
+  "homepage": "https://github.com/wavmson316/dsh-user-only-chat#readme",
+  "bugs": {
+    "url": "https://github.com/wavmson316/dsh-user-only-chat/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" fill="none">
+  <!-- left: the conversation as it is -->
+  <g>
+    <rect x="168" y="44" width="104" height="40" rx="12" fill="#4C8DFF" fill-opacity="0.1" stroke="#4C8DFF" stroke-width="2.4"/>
+    <path d="M184 64H256" stroke="#4C8DFF" stroke-width="3" stroke-linecap="round"/>
+
+    <rect x="44" y="100" width="204" height="40" rx="12" stroke="#9AA6B8" stroke-width="2.2"/>
+    <path d="M60 120H232" stroke="#9AA6B8" stroke-width="3" stroke-linecap="round"/>
+
+    <rect x="44" y="152" width="172" height="40" rx="12" stroke="#9AA6B8" stroke-width="2.2"/>
+    <path d="M60 172H200" stroke="#9AA6B8" stroke-width="3" stroke-linecap="round"/>
+
+    <rect x="44" y="204" width="188" height="40" rx="12" stroke="#9AA6B8" stroke-width="2.2"/>
+    <path d="M60 224H216" stroke="#9AA6B8" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- the fold -->
+  <path d="M320 40V248" stroke="#D5DAE3" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 7"/>
+
+  <!-- right: only what I wrote, the rest folded away -->
+  <g>
+    <rect x="368" y="44" width="104" height="40" rx="12" fill="#4C8DFF" fill-opacity="0.1" stroke="#4C8DFF" stroke-width="2.4"/>
+    <path d="M384 64H456" stroke="#4C8DFF" stroke-width="3" stroke-linecap="round"/>
+
+    <rect x="368" y="100" width="204" height="40" rx="12" stroke="#9AA6B8" stroke-width="2" stroke-dasharray="7 6"/>
+    <rect x="368" y="152" width="172" height="40" rx="12" stroke="#9AA6B8" stroke-width="2" stroke-dasharray="7 6"/>
+    <rect x="368" y="204" width="188" height="40" rx="12" stroke="#9AA6B8" stroke-width="2" stroke-dasharray="7 6"/>
+  </g>
+</svg>
