@@ -7,7 +7,8 @@
 | GitHub 仓库 | ✅ https://github.com/wavmson316/dsh-user-only-chat（public，已加 `dsh-plugin` / `dsh` / `deepseek-harness` topic） |
 | 市场卡片位图 | ✅ `assets/icon-180.png`（180×180 透明 PNG，GitHub raw 可直接取） |
 | 收录 PR | ✅ https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/21268（只加 `data/plugins/wavmson316__dsh-user-only-chat.yml`） |
-| npm 包 | ⬜ 未发布：这台机器没有 npm 凭据（`npm publish` 报 `ENEEDAUTH`） |
+| npm 包 | ✅ `dsh-user-only-chat@1.0.0`，latest 指向 1.0.0；空目录 `npm i dsh-user-only-chat` 已验过，13 个文件齐全 |
+| 发布凭据 | 用一次性 granular token（带 bypass 2FA）发布，**发布后请到 npm 撤销该 token** |
 
 仓库创建时间不满 1 天，CI 会先按「仓库太新」挂起；按贡献指南这个结论是快照，几小时后会自动重跑转绿，不需要推空提交。
 
