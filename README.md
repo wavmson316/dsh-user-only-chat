@@ -51,14 +51,12 @@
 
 ## 上架市场
 
-DSH 没有独立的"提交入口"：官方 Discover 和 dsh-market 读的都是索引源，而当前社区索引就是
-`awesome-dsh-plugin` 列表。所以上架 = 往那个仓库提一个 YAML 文件，合并后两个市场同时可见。
+已提交收录 PR：[awesome-dsh-plugin#21268](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/21268)，
+仓库在 https://github.com/wavmson316/dsh-user-only-chat。合并后官方 Discover 与 dsh-market 会同时收录
+（那个列表本身就是 format-1 索引源）。
 
-发布步骤、会被自动检查的字段、以及人工评审关注点都写在 [publish/PUBLISH.md](publish/PUBLISH.md)，
-PR 要加的那一个文件是 [publish/awesome-entry.yml](publish/awesome-entry.yml)。
-
-已具备的硬条件：`dsh.bundle.patch` + 同目录 `cordis.patch.yml`（最常见的被拒原因）、真实可用代码、
-`engines.dsh`、npm 包名未被占用、`npm pack` 内容完整、36×36 SVG 图标与 180×180 位图市场图。
+npm 包尚未发布（本机无 npm 凭据），所以当前是 GitHub-only 条目：市场里按命令安装，一键装等 npm 发布后可用。
+完整步骤与验收口径见 [publish/PUBLISH.md](publish/PUBLISH.md)，PR 加的那一个文件是 [publish/awesome-entry.yml](publish/awesome-entry.yml)。
 
 ## 已知边界
 
